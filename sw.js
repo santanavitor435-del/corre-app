@@ -1,6 +1,6 @@
 // Guarda os arquivos do app para abrir rápido e funcionar sem internet.
 // Ao mudar algum arquivo, troque a versão abaixo para os celulares baixarem a nova.
-const VERSAO = 'corre-v1';
+const VERSAO = 'corre-v2';
 const ARQUIVOS = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
